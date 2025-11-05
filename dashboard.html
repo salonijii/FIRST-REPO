@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+          <title>NoteKeep</title>
+          <style>
+            .li1 {border: 1px solid #ccc;
+            padding: 20px;
+            background-color: #f9f9f9;
+            margin: 10px; 
+            border-style:dashed;
+            border-radius: 10px;}
+            .li-block { width:20px;}
+            * {margin:10px;}
+            form{display: flex; flex-direction: column; align-items:flex-end;}
+
+            .notes-container {display:grid; grid-template-columns:400px 400px 400px; gap:20px;padding: 20px;}
+
+            .note-box {border:2px solid white; padding:10px; border-radius:9px;}
+          </style>
+
+        </head>
+        <marquee scrollamount="10" bgcolor="pink">Thank you for signing up to NoteKeep!</marquee>
+        <body bgcolor="#FFEBCD">
+            <form>
+                <input type="find" placeholder="Search your notes...     🔍" >
+            </form>
+        <hr>
+        <div class="notes-container">
+            <div class="note-box">📝 <b>Note 1</b><br>Study ECE Theorems today!</div>
+            <div class="note-box">💡 <b>Note 2</b><br>Physics PBL: Bernoulli & Blood Flow.</div>
+            <div class="note-box">📚 <b>Note 3</b><br>Revise Python loops practice set.</div>
+            <div class="note-box">🧠 <b>Note 4</b><br>Biotech project idea brainstorming!</div>
+            <a href="/notes.html"><button>Add Note</button></a>
+        </div>
+
+        </body>
+    </html>
